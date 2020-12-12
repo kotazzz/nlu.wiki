@@ -1,0 +1,1 @@
+[https://github.com/NewLife1324/NewLifeUtils/wiki](Home)
